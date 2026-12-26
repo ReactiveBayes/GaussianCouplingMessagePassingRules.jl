@@ -32,3 +32,14 @@ import Pkg; Pkg.add("GaussianCouplingMessagePassingRules")
   must be selected by some test. `make test test_args="name:rules"` selects items by tag, by
   name or by file; `make help` lists the other targets.
 - Julia 1.10 or later. MIT licence.
+
+## Credits
+
+`GaussianCoupling` is Mykola Lukashchuk's ([@Nimrais](https://github.com/Nimrais)), first
+implemented in ReactiveMP in
+[ReactiveMP.jl#661](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/661). Its potential is the
+edge potential of Gaussian belief propagation as formulated in [1].
+
+1. O. Shental, D. Bickson, P. H. Siegel, J. K. Wolf and D. Dolev, "Gaussian belief propagation for
+   solving systems of linear equations: theory and application," 2008.
+   [arXiv:0810.1119](https://arxiv.org/abs/0810.1119)

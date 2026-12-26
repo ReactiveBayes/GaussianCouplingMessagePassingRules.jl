@@ -161,6 +161,17 @@ diagonal entry of `A⁻¹`.
   variances. The means are exact when GaBP converges, for example when `A` is strictly
   diagonally dominant.
 
+## Credits
+
+`GaussianCoupling` is Mykola Lukashchuk's ([@Nimrais](https://github.com/Nimrais)), first
+implemented in ReactiveMP in
+[ReactiveMP.jl#661](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/661). Its potential is the
+edge potential of Gaussian belief propagation as formulated in [1].
+
+1. O. Shental, D. Bickson, P. H. Siegel, J. K. Wolf and D. Dolev, "Gaussian belief propagation for
+   solving systems of linear equations: theory and application," 2008.
+   [arXiv:0810.1119](https://arxiv.org/abs/0810.1119)
+
 ## API
 
 The node, with its interfaces, factorisation, rules and the conditions under which GaBP is exact:
